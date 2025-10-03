@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Joel Hanson" />
+    <meta
+      name="description"
+      content="This page describes information about myself"
+    />
+    <title>About Me</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Georgia", "Times New Roman", serif;
+        line-height: 1.6;
+        color: #333;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        padding: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .container {
+        max-width: 800px;
+        margin: 0 auto;
+        background: rgba(255, 255, 255, 0.95);
+        padding: 40px;
+        border-radius: 15px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+
+      h1 {
+        color: #2c3e50;
+        font-size: 2.5em;
+        margin-bottom: 30px;
+        text-align: center;
+        position: relative;
+        padding-bottom: 15px;
+      }
+
+      h1::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 100px;
+        height: 3px;
+        background: linear-gradient(90deg, #667eea, #764ba2);
+        border-radius: 2px;
+      }
+
+      p {
+        font-size: 1.1em;
+        margin-bottom: 20px;
+        text-align: justify;
+        color: #444;
+      }
+
+      strong {
+        color: #2c3e50;
+        font-weight: 600;
+      }
+
+      br {
+        margin-bottom: 10px;
+      }
+
+      /* Hover effects */
+      .container:hover {
+        transform: translateY(-5px);
+        transition: transform 0.3s ease;
+        box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+      }
+
+      /* Responsive design */
+      @media (max-width: 768px) {
+        .container {
+          padding: 25px;
+          margin: 10px;
+        }
+
+        h1 {
+          font-size: 2em;
+        }
+
+        p {
+          font-size: 1em;
+        }
+      }
+
+      /* Animation for page load */
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .container {
+        animation: fadeInUp 0.8s ease-out;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>About Me</h1>
+
+      <p>
+        <strong>Hello!</strong><br />
+        My name is <strong>Joel Hanson</strong> — a
+        <strong>GIS Enthusiast and Aspiring Backend Web Developer</strong>
+        <br />
+        <br />
+        I have a background in Geoinformatics and Surveying, I'm passionate
+        about exploring the world through spatial data and uncovering
+        location-based insights. As a GIS enthusiast, I craft meaningful visual
+        stories with tools like ArcGIS, QGIS and StoryMaps.
+        <br />
+        <br />
+        But my journey doesn't stop at maps. I'm expanding into web development
+        to bring GIS to the web, making interactive, data-driven applications
+        accessible to everyone, everywhere. From HTML & CSS to JavaScript and
+        backend development, I'm building the skills to connect geospatial data
+        with modern web technologies.
+        <br />
+        <br />
+        For me, every project is an opportunity to transform raw data into
+        clear, engaging experiences — whether that's designing intuitive web
+        pages, analyzing complex datasets, or simplifying spatial insights.
+        <br />
+        Let's build the future of mapping together!
+      </p>
+    </div>
+  </body>
+</html>

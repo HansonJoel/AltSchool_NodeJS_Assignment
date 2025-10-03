@@ -1,0 +1,44 @@
+[
+  {
+    "Name": "Classic T-Shirt",
+    "Price": 15.99,
+    "Size": "M",
+    "id": 1
+  },
+  {
+    "Name": "Denim Jeans",
+    "Price": 39.99,
+    "Size": "L",
+    "id": 2
+  },
+  {
+    "Name": "Sneakers",
+    "Price": 59.99,
+    "Size": "M",
+    "id": 3
+  },
+  {
+    "Name": "Baseball Cap",
+    "Price": 12.5,
+    "Size": "S",
+    "id": 4
+  },
+  {
+    "Name": "Hoodie",
+    "Price": 29.99,
+    "Size": "L",
+    "id": 5
+  },
+  {
+    "Name": "Classic Polo",
+    "Price": 15.99,
+    "Size": "M",
+    "id": 6
+  },
+  {
+    "id": 7,
+    "Name": "Classic pOLO",
+    "Price": 15.99,
+    "Size": "M"
+  }
+]
